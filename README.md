@@ -100,11 +100,14 @@
 
 ---
 
-### 📊 GitHub Stats & Languages
+---
+
+### 📊 GitHub Stats & Activity
 
 <div align="center">
-  <img height="180em" src="https://streak-stats.demolab.com?user=Firli-stack&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Firli-stack&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=Firli-stack&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   <br /><br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Firli-stack&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
+  <img src="./github-metrics.svg" alt="GitHub Metrics & Languages" />
+  <br /><br />
+  <img src="./dist/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </div>
