@@ -1,6 +1,6 @@
 <div align="center">
 
-  <!-- Header Typing SVG yang sudah diperbaiki -->
+  <!-- Header Typing SVG -->
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Firli+Hanifurahman+%F0%9F%91%8B;Full-Stack+Web+%26+Mobile+Developer;Building+Enterprise+%26+IoT+Systems" alt="Typing SVG" />
   </a>
@@ -92,10 +92,19 @@
 
 ---
 
-### 📊 GitHub Stats
+### 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Firli-stack&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Firli-stack&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" alt="GitHub Trophies" />
+</div>
+
+---
+
+### 📊 GitHub Stats & Languages
+
+<div align="center">
+  <img height="180em" src="https://streak-stats.demolab.com?user=Firli-stack&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Firli-stack&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
   <br /><br />
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Firli-stack&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
 </div>
