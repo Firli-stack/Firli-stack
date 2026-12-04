@@ -22,12 +22,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="452.5280423206234" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="452.5280423206234" y="0" width="3.486940069322537" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="456.0149823899459" y="0" width="1.6487917564578074" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="457.66377414640374" y="0" width="1.3440280343783262" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="459.00780218078205" y="0" width="0.5815305927632701" height="8" fill="#fedf5b"/>
-                    <rect mask="url(#languages-bar)" x="459.5893327735453" y="0" width="0.4106672264546707" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="452.8940946556829" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="452.8940946556829" y="0" width="3.4897606736502653" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="456.3838553293332" y="0" width="1.6501254728599626" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="458.0339808021931" y="0" width="1.34511522578827" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="459.3790960279814" y="0" width="0.5820009959460164" height="8" fill="#fedf5b"/>
+                    <rect mask="url(#languages-bar)" x="459.96109702392744" y="0" width="0.03890297607258508" height="8" fill="#6E4C13"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -62,9 +62,9 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#012456" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                            <path fill="#6E4C13" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        PowerShell
+                        Assembly
                     </div>
                 </div>
             </section>
