@@ -105,7 +105,12 @@
   <br /><br />
 
   <!-- GitHub Metrics -->
-  <img src="./github-metrics.svg" alt="GitHub Metrics & Languages" />
+<!-- Adaptive Top Languages Card (#3B82F6 Accent, Tanpa Token) -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Firli-stack&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&hide=html,css,scss,cython,assembly,shell&hide_border=true&bg_color=00000000&title_color=3B82F6&text_color=E2E8F0" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Firli-stack&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&hide=html,css,scss,cython,assembly,shell&hide_border=true&bg_color=00000000&title_color=3B82F6&text_color=334155" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Firli-stack&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&hide=html,css,scss,cython,assembly,shell&hide_border=true&bg_color=00000000&title_color=3B82F6&text_color=334155" alt="Top Languages" />
+  </picture>
 
   <br /><br />
 
