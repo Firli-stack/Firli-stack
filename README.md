@@ -29,7 +29,7 @@
 - 🚀 Experienced in building end-to-end systems: **Mobile Apps** (React Native / Expo), **Web Ecosystems** (Laravel / PHP / Node.js), and **Real-Time Backends** (WebSocket & Push Notifications)
 - 💡 Passionate about clean architecture, responsive UI/UX, and practical problem-solving through code
 
----
+<br />
 
 ### 🚀 Featured Projects
 
@@ -78,18 +78,27 @@
   </ul>
 </details>
 
----
+<br />
 
 ### 🛠️ Tech Stack
 
-| Category | Technologies |
-| :--- | :--- |
-| **Frontend & Mobile** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) |
-| **Backend** | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white) |
-| **IoT & Edge AI** | ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white) |
-| **Database & Tools** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
+<div align="center">
+  <!-- Adaptive Core Stack -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,tailwind,bootstrap,php,laravel,nodejs,express,py,fastapi&perline=11&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,tailwind,bootstrap,php,laravel,nodejs,express,py,fastapi&perline=11&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts,js,react,tailwind,bootstrap,php,laravel,nodejs,express,py,fastapi&perline=11&theme=dark" alt="Core Stack" />
+  </picture>
+  <br /><br />
+  <!-- Adaptive IoT, Database & Tools -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=raspberrypi,arduino,mysql,sqlite,firebase,git,linux,figma,vscode&perline=9&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=raspberrypi,arduino,mysql,sqlite,firebase,git,linux,figma,vscode&perline=9&theme=light" />
+    <img src="https://skillicons.dev/icons?i=raspberrypi,arduino,mysql,sqlite,firebase,git,linux,figma,vscode&perline=9&theme=dark" alt="IoT, Database & Tools" />
+  </picture>
+</div>
 
----
+<br />
 
 ### 📊 GitHub Stats & Activity
 
@@ -104,7 +113,7 @@
 
   <br /><br />
 
-  <!-- GitHub Metrics (pastikan file ini di-generate ke branch main) -->
+  <!-- GitHub Metrics -->
   <img src="./github-metrics.svg" alt="GitHub Metrics & Languages" />
 
   <br /><br />
