@@ -1,23 +1,10 @@
-<!-- Header Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:2563EB,100:3B82F6&height=145&section=header&text=Firli%20Hanifurahman&fontSize=36&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20Web%20%E2%80%A2%20Mobile%20%E2%80%A2%20IoT%20Developer&descSize=15&descAlignY=60&descColor=DBEAFE" width="100%" alt="Header Banner" />
+<!-- Custom Hero Banner -->
+<img src="./header.svg" width="100%" alt="Firli Hanifurahman — Full-Stack Web, Mobile & IoT Developer" />
+
+<br /><br />
 
 <div align="center">
-
-  <!-- Typing SVG Subtitle -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&height=36&lines=Building+scalable+enterprise+mobile+apps;Crafting+real-time+web+ecosystems;Engineering+IoT+%26+Edge+AI+solutions" alt="Typing SVG" />
-  </a>
-
-  <p>
-    <a href="mailto:firlihanifurahman753@gmail.com">
-      <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-    </a>
-    <a href="https://www.linkedin.com/in/firli-hanifurahman/">
-      <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
-    </a>
-    <img src="https://img.shields.io/badge/Batam%2C%20ID-0F172A?style=for-the-badge&logo=googlemaps&logoColor=3B82F6" alt="Location" />
-  </p>
-
+  <a href="mailto:firlihanifurahman753@gmail.com"><img src="https://img.shields.io/badge/Email-F1F5F9?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/firli-hanifurahman/"><img src="https://img.shields.io/badge/LinkedIn-F1F5F9?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>&nbsp;&nbsp;<img src="https://img.shields.io/badge/Batam%2C%20ID-F1F5F9?style=for-the-badge&logo=googlemaps&logoColor=2563EB" alt="Location" />
 </div>
 
 <br />
