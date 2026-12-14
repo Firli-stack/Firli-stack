@@ -1,15 +1,10 @@
-<!-- Custom Hero Banner -->
-<img src="./header.svg" width="100%" alt="Firli Hanifurahman — Full-Stack Web, Mobile & IoT Developer" />
-
-<br /><br />
-
 <div align="center">
-  <a href="mailto:firlihanifurahman753@gmail.com"><img src="https://img.shields.io/badge/Email-F1F5F9?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/firli-hanifurahman/"><img src="https://img.shields.io/badge/LinkedIn-F1F5F9?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>&nbsp;&nbsp;<img src="https://img.shields.io/badge/Batam%2C%20ID-F1F5F9?style=for-the-badge&logo=googlemaps&logoColor=2563EB" alt="Location" />
+  <img src="./header.svg" width="100%" alt="Firli Hanifurahman — Full-Stack Web, Mobile & IoT Developer" />
+  <br />
+  <a href="mailto:firlihanifurahman753@gmail.com"><img src="https://img.shields.io/badge/Email-F1F5F9?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>&nbsp;<a href="https://www.linkedin.com/in/firli-hanifurahman/"><img src="https://img.shields.io/badge/LinkedIn-F1F5F9?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>&nbsp;<img src="https://img.shields.io/badge/Batam%2C%20ID-F1F5F9?style=for-the-badge&logo=googlemaps&logoColor=2563EB" alt="Location" />
 </div>
 
-<br />
-
-### 👨‍💻 About Me
+### About Me
 
 > *Focused on turning real-world operational & accessibility challenges into clean, production-ready software.*
 
