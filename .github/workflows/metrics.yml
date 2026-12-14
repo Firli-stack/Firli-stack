@@ -7,6 +7,8 @@ on:
   push:
     branches:
       - main
+    paths:
+      - ".github/workflows/metrics.yml"
 
 permissions:
   contents: write
@@ -17,12 +19,15 @@ jobs:
     timeout-minutes: 15
 
     steps:
-      - name: Generate github-metrics.svg
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate base github-metrics.svg
         uses: lowlighter/metrics@latest
         with:
           filename: github-metrics.svg
           token: ${{ secrets.METRICS_TOKEN }}
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          output_action: none
           user: ${{ github.repository_owner }}
 
           base: ""
@@ -30,7 +35,7 @@ jobs:
           config_output: svg
           repositories_forks: no
 
-          # Most Used Languages (tanpa indepth agar venv tidak mendominasi)
+          # Most Used Languages
           plugin_languages: yes
           plugin_languages_sections: most-used
           plugin_languages_details: percentage
@@ -42,3 +47,32 @@ jobs:
           # Kalender Kontribusi 3D
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
+
+      - name: Recolor to Blue Theme (Light & Dark)
+        run: |
+          cp github-metrics.svg github-metrics-dark.svg
+
+          # Light Mode (Palet Biru #2563EB / #3B82F6)
+          sed -i 's/#9be9a8/#bfdbfe/gI' github-metrics.svg
+          sed -i 's/#40c463/#60a5fa/gI' github-metrics.svg
+          sed -i 's/#30a14e/#3b82f6/gI' github-metrics.svg
+          sed -i 's/#216e39/#1d4ed8/gI' github-metrics.svg
+          sed -i 's/#0366d6/#2563eb/gI' github-metrics.svg
+
+          # Dark Mode (Palet Biru + Kotak Kosong Slate Gelap)
+          sed -i 's/#ebedf0/#1e293b/gI' github-metrics-dark.svg
+          sed -i 's/#9be9a8/#1e3a8a/gI' github-metrics-dark.svg
+          sed -i 's/#40c463/#2563eb/gI' github-metrics-dark.svg
+          sed -i 's/#30a14e/#3b82f6/gI' github-metrics-dark.svg
+          sed -i 's/#216e39/#60a5fa/gI' github-metrics-dark.svg
+          sed -i 's/#0366d6/#60a5fa/gI' github-metrics-dark.svg
+          sed -i 's/color:#777/color:#cbd5e1/gI' github-metrics-dark.svg
+          sed -i 's/fill:#959da5/fill:#94a3b8/gI' github-metrics-dark.svg
+
+      - name: Commit & Push SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add github-metrics.svg github-metrics-dark.svg
+          git commit -m "chore: update blue adaptive github metrics" || exit 0
+          git push
