@@ -1,17 +1,28 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/header.svg?v=3" width="100%" alt="Firli Hanifurahman — Full-Stack Web, Mobile & IoT Developer" />
   <br />
-  <a href="mailto:firlihanifurahman753@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=EA4335" /><img src="https://img.shields.io/badge/Email-F1F5F9?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></picture></a>&nbsp;<a href="https://www.linkedin.com/in/firli-hanifurahman/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-1E293B?style=for-the-badge&logo=linkedin&logoColor=38BDF8" /><img src="https://img.shields.io/badge/LinkedIn-F1F5F9?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></picture></a>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Batam%2C%20ID-1E293B?style=for-the-badge&logo=googlemaps&logoColor=60A5FA" /><img src="https://img.shields.io/badge/Batam%2C%20ID-F1F5F9?style=for-the-badge&logo=googlemaps&logoColor=2563EB" alt="Location" /></picture>
+  <a href="mailto:firlihanifurahman753@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=EA4335" /><img src="https://img.shields.io/badge/Email-F1F5F9?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></picture></a>&nbsp;<a href="https://www.linkedin.com/in/firli-hanifurahman/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-1E293B?style=for-the-badge&logo=linkedin&logoColor=38BDF8" /><img src="https://img.shields.io/badge/LinkedIn-F1F5F9?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></picture></a>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Batam%2C%20ID-1E293B?style=for-the-badge&logo=googlemaps&logoColor=60A5FA" /><img src="https://img.shields.io/badge/Batam%2C%20ID-F1F5F9?style=for-the-badge&logo=googlemaps&logoColor=2563EB" alt="Location" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=Firli-stack&label=VIEWS&color=1E293B&style=for-the-badge&abbreviated=true" /><img src="https://komarev.com/ghpvc/?username=Firli-stack&label=VIEWS&color=2563EB&style=for-the-badge&abbreviated=true" alt="Profile Views" /></picture>
 </div>
 
 ### About Me
 
 > *Focused on turning real-world operational & accessibility challenges into clean, production-ready software.*
 
-- 🎓 **Education & Role:** Informatics Engineering student at **Politeknik Negeri Batam** & Full-Stack / Mobile Developer Intern at **PT Artha Solusi Aditama**
-- 🔭 **Current Focus:** Preparing **OnSite Mobile** for production release & refining **BridgeCom** (IoT BISINDO translator)
+- 🎓 **Education:** Informatics Engineering student at **Politeknik Negeri Batam**
+- 🔭 **Current Focus:** Preparing **OnSite Mobile** for Google Play Store release & refining **BridgeCom** (IoT BISINDO translator)
 - ⚙️ **Core Strengths:** Cross-platform **Mobile Apps** (React Native / Expo), **Web Ecosystems** (Laravel / PHP / Node.js), and **Real-Time Systems** (WebSocket & Push Notifications)
 - 💡 **Approach:** Clean architecture, responsive UI/UX, and practical problem-solving through code
+
+<br />
+
+### 💼 Experience
+
+**Full-Stack IT Developer Intern (Web & Mobile)** — **PT Artha Solusi Aditama**  
+<sub><code>Aug 2026 – Present</code> · Batam, Indonesia (Onsite)</sub>
+
+- Developing and maintaining internal enterprise web portals (Staff, Sales, Reporting, HR/Attendance, Kledo-integrated Material Requests, and Reimbursement).
+- Building the cross-platform **OnSite Mobile** app with geofenced attendance, GPS tracking, real-time Socket.IO chat & voice calls, and RBAC approval workflows.
+- Preparing **OnSite Mobile** for Google Play Store production release and assisting in migrating legacy native PHP modules toward Laravel and Rust services.
 
 <br />
 
@@ -106,6 +117,10 @@
   </tr>
 </table>
 
+<p align="center">
+  <sub><b>Currently Exploring:</b> <code>Rust</code> (backend services) · <code>Google Play Store</code> production release · System &amp; database optimization</sub>
+</p>
+
 <br />
 
 ### 📊 GitHub Stats & Activity
@@ -119,7 +134,11 @@
     <img width="410" src="https://streak-stats.demolab.com?user=Firli-stack&hide_border=true&background=00000000&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" alt="GitHub Streak" />
   </picture>
   &nbsp;
-  <img width="410" src="./github-metrics.svg" alt="GitHub Metrics & Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./github-metrics.svg" />
+    <img width="410" src="./github-metrics.svg" alt="GitHub Metrics & Languages" />
+  </picture>
 
   <br /><br />
 
