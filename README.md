@@ -20,9 +20,8 @@
 **Full-Stack IT Developer Intern (Web & Mobile)** — **PT Artha Solusi Aditama**  
 <sub><code>Aug 2026 – Present</code> · Batam, Indonesia (Onsite)</sub>
 
-- Developing and maintaining internal enterprise web portals (Staff, Sales, Reporting, HR/Attendance, Kledo-integrated Material Requests, and Reimbursement).
-- Building the cross-platform **OnSite Mobile** app with geofenced attendance, GPS tracking, real-time Socket.IO chat & voice calls, and RBAC approval workflows.
-- Preparing **OnSite Mobile** for Google Play Store production release and assisting in migrating legacy native PHP modules toward Laravel and Rust services.
+- **ASA Web Portal:** Developing and maintaining internal enterprise modules (Staff, Sales, Reporting, HR/Attendance, Kledo-integrated Material Requests, and Reimbursement), and assisting in migrating legacy native PHP modules to **Laravel** and **Rust** services.
+- **OnSite Mobile:** Building the cross-platform app using **React Native (Expo)** and **TypeScript** with geofenced attendance, GPS tracking, real-time Socket.IO chat & voice calls, and RBAC approval workflows, while preparing it for Google Play Store production release.
 
 <br />
 
