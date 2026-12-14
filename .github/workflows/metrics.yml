@@ -1,33 +1,44 @@
-name: Generate GitHub Stats & Graph
+name: GitHub Metrics
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 0 * * *" # Update otomatis tiap hari jam 07:00 WIB
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
 
 jobs:
-  build:
+  github-insights:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+
     steps:
       - name: Generate github-metrics.svg
         uses: lowlighter/metrics@latest
         with:
+          filename: github-metrics.svg
           token: ${{ secrets.METRICS_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
-          user: Firli-stack
-          template: classic
+          user: ${{ github.repository_owner }}
+
           base: ""
           config_timezone: Asia/Jakarta
+          config_output: svg
+          repositories_forks: no
+
+          # Most Used Languages (tanpa indepth agar venv tidak mendominasi)
           plugin_languages: yes
-          plugin_languages_indepth: no
+          plugin_languages_sections: most-used
           plugin_languages_details: percentage
-          plugin_languages_limit: 6
+          plugin_languages_limit: 8
           plugin_languages_threshold: 2%
-          plugin_languages_colors: github
-          plugin_languages_ignored: html, css, scss, cython, assembly, powershell, batchfile, shell
+          plugin_languages_ignored: html, css, scss, cython, assembly, shell, batchfile, makefile, dockerfile
+          plugin_languages_indepth: no
+
+          # Kalender Kontribusi 3D
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
-          filename: github-metrics.svg
