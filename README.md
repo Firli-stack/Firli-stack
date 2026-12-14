@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./header.svg" width="100%" alt="Firli Hanifurahman — Full-Stack Web, Mobile & IoT Developer" />
+<img src="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/header.svg?v=2" width="100%" alt="Firli Hanifurahman — Full-Stack Web, Mobile & IoT Developer" />
   <br />
   <a href="mailto:firlihanifurahman753@gmail.com"><img src="https://img.shields.io/badge/Email-F1F5F9?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>&nbsp;<a href="https://www.linkedin.com/in/firli-hanifurahman/"><img src="https://img.shields.io/badge/LinkedIn-F1F5F9?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>&nbsp;<img src="https://img.shields.io/badge/Batam%2C%20ID-F1F5F9?style=for-the-badge&logo=googlemaps&logoColor=2563EB" alt="Location" />
 </div>
