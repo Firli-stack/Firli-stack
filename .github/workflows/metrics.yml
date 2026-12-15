@@ -2,7 +2,7 @@ name: GitHub Metrics
 
 on:
   schedule:
-    - cron: "0 0 * * *" # Update otomatis tiap hari jam 07:00 WIB
+    - cron: "0 0 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -35,7 +35,6 @@ jobs:
           config_output: svg
           repositories_forks: no
 
-          # Most Used Languages
           plugin_languages: yes
           plugin_languages_sections: most-used
           plugin_languages_details: percentage
@@ -44,28 +43,27 @@ jobs:
           plugin_languages_ignored: html, css, scss, cython, assembly, shell, batchfile, makefile, dockerfile
           plugin_languages_indepth: no
 
-          # Kalender Kontribusi 3D
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
 
-      - name: Recolor to Blue Theme (Light & Dark)
+      - name: Recolor GitHub Metrics (Deep Moss & Stone)
         run: |
           cp github-metrics.svg github-metrics-dark.svg
 
-          # Light Mode (Palet Biru #2563EB / #3B82F6)
-          sed -i 's/#9be9a8/#bfdbfe/gI' github-metrics.svg
-          sed -i 's/#40c463/#60a5fa/gI' github-metrics.svg
-          sed -i 's/#30a14e/#3b82f6/gI' github-metrics.svg
-          sed -i 's/#216e39/#1d4ed8/gI' github-metrics.svg
-          sed -i 's/#0366d6/#2563eb/gI' github-metrics.svg
+          # Light Mode Palette (Moss & Stone)
+          sed -i 's/#9be9a8/#CFE3D6/gI' github-metrics.svg
+          sed -i 's/#40c463/#8FB89E/gI' github-metrics.svg
+          sed -i 's/#30a14e/#5A7D67/gI' github-metrics.svg
+          sed -i 's/#216e39/#2E4738/gI' github-metrics.svg
+          sed -i 's/#0366d6/#2E4738/gI' github-metrics.svg
 
-          # Dark Mode (Palet Biru + Kotak Kosong Slate Gelap)
-          sed -i 's/#ebedf0/#1e293b/gI' github-metrics-dark.svg
-          sed -i 's/#9be9a8/#1e3a8a/gI' github-metrics-dark.svg
-          sed -i 's/#40c463/#2563eb/gI' github-metrics-dark.svg
-          sed -i 's/#30a14e/#3b82f6/gI' github-metrics-dark.svg
-          sed -i 's/#216e39/#60a5fa/gI' github-metrics-dark.svg
-          sed -i 's/#0366d6/#60a5fa/gI' github-metrics-dark.svg
+          # Dark Mode Palette (Deep Moss & Stone)
+          sed -i 's/#ebedf0/#1B241F/gI' github-metrics-dark.svg
+          sed -i 's/#9be9a8/#2E4738/gI' github-metrics-dark.svg
+          sed -i 's/#40c463/#4A6E58/gI' github-metrics-dark.svg
+          sed -i 's/#30a14e/#7FA68E/gI' github-metrics-dark.svg
+          sed -i 's/#216e39/#B5D1BE/gI' github-metrics-dark.svg
+          sed -i 's/#0366d6/#B5D1BE/gI' github-metrics-dark.svg
           sed -i 's/color:#777/color:#cbd5e1/gI' github-metrics-dark.svg
           sed -i 's/fill:#959da5/fill:#94a3b8/gI' github-metrics-dark.svg
 
@@ -74,5 +72,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add github-metrics.svg github-metrics-dark.svg
-          git commit -m "chore: update blue adaptive github metrics" || exit 0
+          git commit -m "chore: update deep moss & stone github metrics" || exit 0
           git push
+
+
