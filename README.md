@@ -158,9 +158,9 @@
       </td>
       <td align="center" valign="middle" width="52%">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./github-metrics.svg" />
-          <img src="./github-metrics.svg" alt="GitHub Metrics & Languages" />
+          <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg?v=2" />
+          <source media="(prefers-color-scheme: light)" srcset="./github-metrics.svg?v=v2" />
+          <img src="./github-metrics.svg?v=v2" alt="GitHub Metrics & Languages" />
         </picture>
       </td>
     </tr>
