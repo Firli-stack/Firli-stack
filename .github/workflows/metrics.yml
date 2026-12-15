@@ -46,26 +46,63 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
 
-      - name: Recolor GitHub Metrics (Deep Moss & Stone)
+      - name: Recolor GitHub Metrics (Light & Dark - Deep Moss & Stone)
         run: |
-          cp github-metrics.svg github-metrics-dark.svg
+          python3 - <<'EOF'
+          from pathlib import Path
 
-          # Light Mode Palette (Moss & Stone)
-          sed -i 's/#9be9a8/#CFE3D6/gI' github-metrics.svg
-          sed -i 's/#40c463/#8FB89E/gI' github-metrics.svg
-          sed -i 's/#30a14e/#5A7D67/gI' github-metrics.svg
-          sed -i 's/#216e39/#2E4738/gI' github-metrics.svg
-          sed -i 's/#0366d6/#2E4738/gI' github-metrics.svg
+          base_svg = Path("github-metrics.svg").read_text(encoding="utf-8")
 
-          # Dark Mode Palette (Deep Moss & Stone)
-          sed -i 's/#ebedf0/#1B241F/gI' github-metrics-dark.svg
-          sed -i 's/#9be9a8/#2E4738/gI' github-metrics-dark.svg
-          sed -i 's/#40c463/#4A6E58/gI' github-metrics-dark.svg
-          sed -i 's/#30a14e/#7FA68E/gI' github-metrics-dark.svg
-          sed -i 's/#216e39/#B5D1BE/gI' github-metrics-dark.svg
-          sed -i 's/#0366d6/#B5D1BE/gI' github-metrics-dark.svg
-          sed -i 's/color:#777/color:#cbd5e1/gI' github-metrics-dark.svg
-          sed -i 's/fill:#959da5/fill:#94a3b8/gI' github-metrics-dark.svg
+          # Mapping warna untuk LIGHT MODE (Deep Moss & Stone)
+          light_map = {
+              "#2563eb": "#2E4738",
+              "#0366d6": "#2E4738",
+              "#1d4ed8": "#2E4738",
+              "#216e39": "#2E4738",
+              "#30a14e": "#4A6E58",
+              "#3b82f6": "#5A7D67",
+              "#40c463": "#6B8E78",
+              "#60a5fa": "#8FB89E",
+              "#9be9a8": "#B5D1BE",
+              "#bfdbfe": "#CFE3D6",
+              "#ebedf0": "#E5ECE7",
+              "color:#777": "color:#334155",
+              "fill:#959da5": "fill:#4A6E58",
+          }
+
+          light_svg = base_svg
+          for old, new in light_map.items():
+              light_svg = light_svg.replace(old, new)
+              light_svg = light_svg.replace(old.upper(), new)
+              light_svg = light_svg.replace(old.lower(), new)
+
+          # Mapping warna untuk DARK MODE (Deep Moss & Stone)
+          dark_map = {
+              "#2563eb": "#9EC4AC",
+              "#0366d6": "#9EC4AC",
+              "#1d4ed8": "#B5D1BE",
+              "#216e39": "#B5D1BE",
+              "#3b82f6": "#7FA68E",
+              "#30a14e": "#7FA68E",
+              "#60a5fa": "#5A7D67",
+              "#40c463": "#4A6E58",
+              "#bfdbfe": "#2E4738",
+              "#9be9a8": "#2E4738",
+              "#ebedf0": "#1B241F",
+              "#1b241f": "#1B241F",
+              "color:#777": "color:#CBD5E1",
+              "fill:#959da5": "fill:#94A3B8",
+          }
+
+          dark_svg = base_svg
+          for old, new in dark_map.items():
+              dark_svg = dark_svg.replace(old, new)
+              dark_svg = dark_svg.replace(old.upper(), new)
+              dark_svg = dark_svg.replace(old.lower(), new)
+
+          Path("github-metrics.svg").write_text(light_svg, encoding="utf-8")
+          Path("github-metrics-dark.svg").write_text(dark_svg, encoding="utf-8")
+          EOF
 
       - name: Commit & Push SVGs
         run: |
@@ -74,5 +111,3 @@ jobs:
           git add github-metrics.svg github-metrics-dark.svg
           git commit -m "chore: update deep moss & stone github metrics" || exit 0
           git push
-
-
