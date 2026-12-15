@@ -158,9 +158,9 @@
       </td>
       <td align="center" valign="middle" width="52%">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg?v=2" />
-          <source media="(prefers-color-scheme: light)" srcset="./github-metrics.svg?v=v2" />
-          <img src="./github-metrics.svg?v=v2" alt="GitHub Metrics & Languages" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/github-metrics-dark.svg?v=2" />
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/github-metrics.svg?v=2" />
+          <img src="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/github-metrics.svg?v=2" alt="GitHub Metrics & Languages" />
         </picture>
       </td>
     </tr>
@@ -170,9 +170,9 @@
 
   <!-- Contribution Snake (branch output) -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Firli-stack/Firli-stack/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Firli-stack/Firli-stack/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Firli-stack/Firli-stack/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Firli-stack/Firli-stack/output/github-contribution-grid-snake-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Firli-stack/Firli-stack/output/github-contribution-grid-snake.svg?v=2" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Firli-stack/Firli-stack/output/github-contribution-grid-snake.svg?v=2" />
   </picture>
 
 </div>
@@ -180,7 +180,7 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/footer.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/footer-light.svg?v=1" />
-  <img src="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/footer-light.svg?v=1" width="100%" alt="Footer Banner" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/footer.svg?v=3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/footer-light.svg?v=2" />
+  <img src="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/footer-light.svg?v=2" width="100%" alt="Footer Banner" />
 </picture>
