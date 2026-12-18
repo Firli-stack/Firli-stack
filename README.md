@@ -18,8 +18,21 @@
 
 <table>
   <tr>
+    <th width="38%" align="left">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PROFILE-1A241E?style=for-the-badge&logo=github&logoColor=7FA68E" />
+        <img src="https://img.shields.io/badge/PROFILE-4A6E58?style=for-the-badge&logo=github&logoColor=EEF2EE" alt="Profile" />
+      </picture>
+    </th>
+    <th width="62%" align="left">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/EXPERIENCE-1A241E?style=for-the-badge&logo=briefcase&logoColor=9EC4AC" />
+        <img src="https://img.shields.io/badge/EXPERIENCE-3B5947?style=for-the-badge&logo=briefcase&logoColor=EEF2EE" alt="Experience" />
+      </picture>
+    </th>
+  </tr>
+  <tr>
     <td width="38%" valign="top">
-      <b>Profile</b><br /><br />
       Informatics Engineering student at Politeknik Negeri Batam.<br /><br />
       <b>Core Focus</b><br />
       Cross-platform mobile apps, web systems, real-time comms, and Edge AI.<br /><br />
@@ -47,25 +60,61 @@
 
 <table>
   <tr>
+    <th width="50%" align="left">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/ASA_Web_Portal-1A241E?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/ASA_Web_Portal-3B5947?style=for-the-badge" alt="ASA Web Portal" />
+      </picture>
+      <img src="https://img.shields.io/badge/Enterprise-4A6E58?style=for-the-badge" alt="Enterprise" />
+      <img src="https://img.shields.io/badge/Private-5E7366?style=for-the-badge" alt="Private" />
+    </th>
+    <th width="50%" align="left">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/OnSite_Mobile-1A241E?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/OnSite_Mobile-3B5947?style=for-the-badge" alt="OnSite Mobile" />
+      </picture>
+      <img src="https://img.shields.io/badge/Enterprise-4A6E58?style=for-the-badge" alt="Enterprise" />
+      <img src="https://img.shields.io/badge/Private-5E7366?style=for-the-badge" alt="Private" />
+    </th>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <b>ASA Web Portal</b> (Enterprise, Private)<br /><br />
       Internal web ecosystem integrated with OnSite Mobile for staff portals, reporting, HR attendance, material requests, and reimbursements.<br /><br />
       <b>Stack:</b> PHP, Laravel, JavaScript, Tailwind CSS, MySQL
     </td>
     <td width="50%" valign="top">
-      <b>OnSite Mobile</b> (Enterprise, Private)<br /><br />
       Field operations app with geofenced attendance, daily activity sync, Socket.IO chat and voice calls, material tracking, and RBAC approvals.<br /><br />
       <b>Stack:</b> React Native, Expo, TypeScript, Node.js, Socket.IO
     </td>
   </tr>
   <tr>
+    <th width="50%" align="left">
+      <a href="https://github.com/Firli-stack/BridgeCom">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/BridgeCom-1A241E?style=for-the-badge" />
+          <img src="https://img.shields.io/badge/BridgeCom-3B5947?style=for-the-badge" alt="BridgeCom" />
+        </picture>
+      </a>
+      <img src="https://img.shields.io/badge/Edge_AI-4A6E58?style=for-the-badge" alt="Edge AI" />
+      <img src="https://img.shields.io/badge/Public-6E8577?style=for-the-badge" alt="Public" />
+    </th>
+    <th width="50%" align="left">
+      <a href="https://github.com/Firli-stack/ResQ-Freeze">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/ResQ--Freeze-1A241E?style=for-the-badge" />
+          <img src="https://img.shields.io/badge/ResQ--Freeze-3B5947?style=for-the-badge" alt="ResQ-Freeze" />
+        </picture>
+      </a>
+      <img src="https://img.shields.io/badge/IoT-4A6E58?style=for-the-badge" alt="IoT" />
+      <img src="https://img.shields.io/badge/Public-6E8577?style=for-the-badge" alt="Public" />
+    </th>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Firli-stack/BridgeCom"><b>BridgeCom</b></a> (IoT and Edge AI, Public)<br /><br />
       Real-time BISINDO sign language translator for inclusive classrooms with WebSocket streaming, SQLite storage, and smart standby.<br /><br />
       <b>Stack:</b> Python, Raspberry Pi, OpenCV, MediaPipe, TensorFlow, NumPy
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Firli-stack/ResQ-Freeze"><b>ResQ-Freeze</b></a> (IoT, Public)<br /><br />
       Smart cold-chain and refrigerator monitoring with gas and humidity sensors, automated spoilage alerts, and recipe suggestions.<br /><br />
       <b>Stack:</b> ESP32, Python, FastAPI, REST API
     </td>
@@ -167,7 +216,7 @@
     </tr>
   </table>
   <br />
-<picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Firli-stack/Firli-stack/output/github-contribution-grid-snake-dark.svg?v=5" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Firli-stack/Firli-stack/output/github-contribution-grid-snake.svg?v=5" />
     <img width="100%" alt="Contribution Snake" src="https://raw.githubusercontent.com/Firli-stack/Firli-stack/output/github-contribution-grid-snake.svg?v=5" />
