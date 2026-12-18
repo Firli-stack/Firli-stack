@@ -144,7 +144,7 @@
 </table>
 
 <p align="center">
-  <sub><b>Currently Exploring:</b> <code>Rust</code> (backend services) · <code>Google Play Store</code> production release · System &amp; database optimization</sub>
+  <sub><b>Currently Exploring:</b> High-concurrency microservices · <code>Google Play Store</code> production release · System &amp; database optimization</sub>
 </p>
 
 <picture>
