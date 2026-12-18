@@ -5,7 +5,7 @@
     <img src="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/header-light.svg?v=1" width="100%" alt="Firli Hanifurahman — Full-Stack Web, Mobile & IoT Developer" />
   </picture>
   <br />
-  <a href="mailto:firlihanifurahman753@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-1A241E?style=for-the-badge&logo=gmail&logoColor=EA4335" /><img src="https://img.shields.io/badge/Email-EEF2EE?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></picture></a>&nbsp;<a href="https://www.linkedin.com/in/firli-hanifurahman/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-1A241E?style=for-the-badge&logo=linkedin&logoColor=7FA68E" /><img src="https://img.shields.io/badge/LinkedIn-EEF2EE?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></picture></a>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Batam%2C%20ID-1A241E?style=for-the-badge&logo=googlemaps&logoColor=D4B483" /><img src="https://img.shields.io/badge/Batam%2C%20ID-EEF2EE?style=for-the-badge&logo=googlemaps&logoColor=4A6E58" alt="Location" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=Firli-stack&label=VIEWS&color=4A6E58&style=for-the-badge&abbreviated=true" /><img src="https://komarev.com/ghpvc/?username=Firli-stack&label=VIEWS&color=4A6E58&style=for-the-badge&abbreviated=true" alt="Profile Views" /></picture>
+  <a href="mailto:firlihanifurahman753@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-1A241E?style=for-the-badge&logo=gmail&logoColor=EA4335" /><img src="https://img.shields.io/badge/Email-EEF2EE?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></picture></a>&nbsp;<a href="https://www.linkedin.com/in/firli-hanifurahman/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-1A241E?style=for-the-badge&logo=linkedin&logoColor=7FA68E" /><img src="https://img.shields.io/badge/LinkedIn-EEF2EE?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></picture></a>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Batam%2C%20ID-1A241E?style=for-the-badge&logo=googlemaps&logoColor=D4B483" /><img src="https://img.shields.io/badge/Batam%2C%20ID-EEF2EE?style=for-the-badge&logo=googlemaps&logoColor=4A6E58" alt="Location" /></picture>&nbsp;<img src="https://komarev.com/ghpvc/?username=Firli-stack&label=VIEWS&color=4A6E58&style=for-the-badge&abbreviated=true" alt="Profile Views" />
 </div>
 
 <picture>
@@ -62,7 +62,7 @@
     <td width="50%" valign="top">
       <a href="https://github.com/Firli-stack/BridgeCom"><b>BridgeCom</b></a> &nbsp;<sub><code>IoT & Edge AI</code> · <code>Public</code></sub>
       <p>Real-time Indonesian Sign Language (BISINDO) translation system for inclusive classroom learning powered by computer vision and edge computing.</p>
-      <sub><b>Stack:</b> Python · Raspberry Pi · MediaPipe · LSTM · WebSocket · SQLite</sub>
+      <sub><b>Stack:</b> Python · Raspberry Pi · OpenCV · MediaPipe · TensorFlow (LSTM) · NumPy · WebSocket · SQLite</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Firli-stack/ResQ-Freeze"><b>ResQ-Freeze</b></a> &nbsp;<sub><code>IoT</code> · <code>Public</code></sub>
@@ -87,7 +87,7 @@
   <img src="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/divider-light.svg?v=1" width="100%" alt="" />
 </picture>
 
-<h3>Tech Stack</h3>
+### Tech Stack
 
 <table>
   <tr>
@@ -122,7 +122,7 @@
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/SQLite-1A241E?style=for-the-badge&logo=sqlite&logoColor=38BDF8" /><img src="https://img.shields.io/badge/SQLite-EEF2EE?style=for-the-badge&logo=sqlite&logoColor=003B57" alt="SQLite" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Docker-1A241E?style=for-the-badge&logo=docker&logoColor=2496ED" /><img src="https://img.shields.io/badge/Docker-EEF2EE?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub_Actions-1A241E?style=for-the-badge&logo=githubactions&logoColor=2088FF" /><img src="https://img.shields.io/badge/GitHub_Actions-EEF2EE?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" /></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PM2-1A241E?style=for-the-badge&logo=pm2&logoColor=2B037A" /><img src="https://img.shields.io/badge/PM2-EEF2EE?style=for-the-badge&logo=pm2&logoColor=2B037A" alt="PM2" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PM2-1A241E?style=for-the-badge&logo=pm2&logoColor=A78BFA" /><img src="https://img.shields.io/badge/PM2-EEF2EE?style=for-the-badge&logo=pm2&logoColor=2B037A" alt="PM2" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Firebase-1A241E?style=for-the-badge&logo=firebase&logoColor=FFCA28" /><img src="https://img.shields.io/badge/Firebase-EEF2EE?style=for-the-badge&logo=firebase&logoColor=D97706" alt="Firebase" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Git-1A241E?style=for-the-badge&logo=git&logoColor=F05032" /><img src="https://img.shields.io/badge/Git-EEF2EE?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Linux-1A241E?style=for-the-badge&logo=linux&logoColor=FCC624" /><img src="https://img.shields.io/badge/Linux-EEF2EE?style=for-the-badge&logo=linux&logoColor=18241D" alt="Linux" /></picture>
