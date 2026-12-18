@@ -87,7 +87,7 @@
   <img src="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/divider-light.svg?v=1" width="100%" alt="" />
 </picture>
 
-### Tech Stack
+<h3>Tech Stack</h3>
 
 <table>
   <tr>
@@ -102,7 +102,7 @@
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Bootstrap-1A241E?style=for-the-badge&logo=bootstrap&logoColor=A78BFA" /><img src="https://img.shields.io/badge/Bootstrap-EEF2EE?style=for-the-badge&logo=bootstrap&logoColor=7952B3" alt="Bootstrap" /></picture>
     </td>
     <td width="50%" valign="top">
-      <b>Backend</b><br />
+      <b>Backend &amp; Systems</b><br />
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PHP-1A241E?style=for-the-badge&logo=php&logoColor=818CF8" /><img src="https://img.shields.io/badge/PHP-EEF2EE?style=for-the-badge&logo=php&logoColor=4F5B93" alt="PHP" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Laravel-1A241E?style=for-the-badge&logo=laravel&logoColor=FF2D20" /><img src="https://img.shields.io/badge/Laravel-EEF2EE?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="Laravel" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Node.js-1A241E?style=for-the-badge&logo=nodedotjs&logoColor=4ADE80" /><img src="https://img.shields.io/badge/Node.js-EEF2EE?style=for-the-badge&logo=nodedotjs&logoColor=16A34A" alt="Node.js" /></picture>
@@ -110,25 +110,35 @@
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-1A241E?style=for-the-badge&logo=python&logoColor=60A5FA" /><img src="https://img.shields.io/badge/Python-EEF2EE?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/FastAPI-1A241E?style=for-the-badge&logo=fastapi&logoColor=2DD4BF" /><img src="https://img.shields.io/badge/FastAPI-EEF2EE?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Flask-1A241E?style=for-the-badge&logo=flask&logoColor=FFFFFF" /><img src="https://img.shields.io/badge/Flask-EEF2EE?style=for-the-badge&logo=flask&logoColor=18241D" alt="Flask" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Rust-1A241E?style=for-the-badge&logo=rust&logoColor=DEA584" /><img src="https://img.shields.io/badge/Rust-EEF2EE?style=for-the-badge&logo=rust&logoColor=B7410E" alt="Rust" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Socket.IO-1A241E?style=for-the-badge&logo=socketdotio&logoColor=FFFFFF" /><img src="https://img.shields.io/badge/Socket.IO-EEF2EE?style=for-the-badge&logo=socketdotio&logoColor=18241D" alt="Socket.IO" /></picture>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>Database &amp; Tools</b><br />
+      <b>Database, DevOps &amp; Tools</b><br />
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/MySQL-1A241E?style=for-the-badge&logo=mysql&logoColor=38BDF8" /><img src="https://img.shields.io/badge/MySQL-EEF2EE?style=for-the-badge&logo=mysql&logoColor=00758F" alt="MySQL" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/MariaDB-1A241E?style=for-the-badge&logo=mariadb&logoColor=60A5FA" /><img src="https://img.shields.io/badge/MariaDB-EEF2EE?style=for-the-badge&logo=mariadb&logoColor=003545" alt="MariaDB" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/SQLite-1A241E?style=for-the-badge&logo=sqlite&logoColor=38BDF8" /><img src="https://img.shields.io/badge/SQLite-EEF2EE?style=for-the-badge&logo=sqlite&logoColor=003B57" alt="SQLite" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Docker-1A241E?style=for-the-badge&logo=docker&logoColor=2496ED" /><img src="https://img.shields.io/badge/Docker-EEF2EE?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub_Actions-1A241E?style=for-the-badge&logo=githubactions&logoColor=2088FF" /><img src="https://img.shields.io/badge/GitHub_Actions-EEF2EE?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PM2-1A241E?style=for-the-badge&logo=pm2&logoColor=2B037A" /><img src="https://img.shields.io/badge/PM2-EEF2EE?style=for-the-badge&logo=pm2&logoColor=2B037A" alt="PM2" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Firebase-1A241E?style=for-the-badge&logo=firebase&logoColor=FFCA28" /><img src="https://img.shields.io/badge/Firebase-EEF2EE?style=for-the-badge&logo=firebase&logoColor=D97706" alt="Firebase" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Git-1A241E?style=for-the-badge&logo=git&logoColor=F05032" /><img src="https://img.shields.io/badge/Git-EEF2EE?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Linux-1A241E?style=for-the-badge&logo=linux&logoColor=FCC624" /><img src="https://img.shields.io/badge/Linux-EEF2EE?style=for-the-badge&logo=linux&logoColor=18241D" alt="Linux" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Postman-1A241E?style=for-the-badge&logo=postman&logoColor=FF6C37" /><img src="https://img.shields.io/badge/Postman-EEF2EE?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="Postman" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Jira-1A241E?style=for-the-badge&logo=jira&logoColor=0052CC" /><img src="https://img.shields.io/badge/Jira-EEF2EE?style=for-the-badge&logo=jira&logoColor=0052CC" alt="Jira" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Figma-1A241E?style=for-the-badge&logo=figma&logoColor=F24E1E" /><img src="https://img.shields.io/badge/Figma-EEF2EE?style=for-the-badge&logo=figma&logoColor=F24E1E" alt="Figma" /></picture>
     </td>
     <td width="50%" valign="top">
-      <b>IoT &amp; Edge AI</b><br />
+      <b>IoT, Vision &amp; Edge AI</b><br />
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/ESP32-1A241E?style=for-the-badge&logo=espressif&logoColor=E7352C" /><img src="https://img.shields.io/badge/ESP32-EEF2EE?style=for-the-badge&logo=espressif&logoColor=E7352C" alt="ESP32" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Arduino-1A241E?style=for-the-badge&logo=arduino&logoColor=00979D" /><img src="https://img.shields.io/badge/Arduino-EEF2EE?style=for-the-badge&logo=arduino&logoColor=00979D" alt="Arduino" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Raspberry_Pi-1A241E?style=for-the-badge&logo=raspberrypi&logoColor=E11D48" /><img src="https://img.shields.io/badge/Raspberry_Pi-EEF2EE?style=for-the-badge&logo=raspberrypi&logoColor=A22846" alt="Raspberry Pi" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/MediaPipe-1A241E?style=for-the-badge&logo=google&logoColor=2DD4BF" /><img src="https://img.shields.io/badge/MediaPipe-EEF2EE?style=for-the-badge&logo=google&logoColor=0097A7" alt="MediaPipe" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/OpenCV-1A241E?style=for-the-badge&logo=opencv&logoColor=5C3EE8" /><img src="https://img.shields.io/badge/OpenCV-EEF2EE?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="OpenCV" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/TensorFlow-1A241E?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" /><img src="https://img.shields.io/badge/TensorFlow-EEF2EE?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/NumPy-1A241E?style=for-the-badge&logo=numpy&logoColor=4DABCF" /><img src="https://img.shields.io/badge/NumPy-EEF2EE?style=for-the-badge&logo=numpy&logoColor=013243" alt="NumPy" /></picture>
     </td>
   </tr>
 </table>
