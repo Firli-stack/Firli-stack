@@ -19,17 +19,19 @@
 <table>
   <tr>
     <td width="38%" valign="top">
-      <b>Profile</b><br />
-      Informatics Engineering — Politeknik Negeri Batam<br />
-      <b>Focus:</b> Mobile Apps · Web Systems · Edge AI<br />
-      <b>Current:</b> Play Store release &amp; BridgeCom
+      <b>Profile</b><br /><br />
+      Informatics Engineering student at Politeknik Negeri Batam.<br /><br />
+      <b>Core Focus</b><br />
+      Cross-platform mobile apps, web systems, real-time comms, and Edge AI.<br /><br />
+      <b>Current Milestone</b><br />
+      Preparing OnSite Mobile for Google Play Store release and refining BridgeCom.
     </td>
     <td width="62%" valign="top">
-      <b>Full-Stack IT Developer Intern (Web &amp; Mobile)</b><br />
-      PT Artha Solusi Aditama · Aug 2026 – Present · Batam
+      <b>Full-Stack IT Developer Intern (Web and Mobile)</b><br />
+      PT Artha Solusi Aditama, Aug 2026 to Present, Batam<br /><br />
       <ul>
-        <li><b>ASA Web Portal:</b> Internal modules (Staff, Sales, HR/Attendance, Reimbursement) &amp; PHP-to-Laravel/Rust migration.</li>
-        <li><b>OnSite Mobile:</b> Field app with geofenced attendance, GPS tracking, Socket.IO chat/calls &amp; RBAC approvals.</li>
+        <li><b>ASA Web Portal:</b> Maintaining internal staff, sales, HR, attendance, and reimbursement modules, plus migrating legacy PHP to Laravel and Rust services.</li>
+        <li><b>OnSite Mobile:</b> React Native (Expo) and TypeScript app with geofenced attendance, GPS tracking, Socket.IO chat and voice calls, and RBAC approvals.</li>
       </ul>
     </td>
   </tr>
@@ -46,36 +48,36 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>ASA Web Portal</b> · <i>Enterprise · Private</i><br />
-      Internal company ecosystem integrated with OnSite Mobile for operations, HR/attendance, and finance.<br />
-      <b>Stack:</b> PHP · Laravel · Tailwind CSS · MySQL
+      <b>ASA Web Portal</b> (Enterprise, Private)<br /><br />
+      Internal web ecosystem integrated with OnSite Mobile for staff portals, reporting, HR attendance, material requests, and reimbursements.<br /><br />
+      <b>Stack:</b> PHP, Laravel, JavaScript, Tailwind CSS, MySQL
     </td>
     <td width="50%" valign="top">
-      <b>OnSite Mobile</b> · <i>Enterprise · Private</i><br />
-      Field operations app featuring geofencing, daily activity sync, real-time chat/calls, and RBAC approvals.<br />
-      <b>Stack:</b> React Native · Expo · TypeScript · Socket.IO
+      <b>OnSite Mobile</b> (Enterprise, Private)<br /><br />
+      Field operations app with geofenced attendance, daily activity sync, Socket.IO chat and voice calls, material tracking, and RBAC approvals.<br /><br />
+      <b>Stack:</b> React Native, Expo, TypeScript, Node.js, Socket.IO
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Firli-stack/BridgeCom"><b>BridgeCom</b></a> · <i>IoT &amp; Edge AI · Public</i><br />
-      Real-time BISINDO sign language translator on Raspberry Pi for inclusive classroom learning.<br />
-      <b>Stack:</b> Python · OpenCV · MediaPipe · TensorFlow (LSTM) · NumPy
+      <a href="https://github.com/Firli-stack/BridgeCom"><b>BridgeCom</b></a> (IoT and Edge AI, Public)<br /><br />
+      Real-time BISINDO sign language translator for inclusive classrooms with WebSocket streaming, SQLite storage, and smart standby.<br /><br />
+      <b>Stack:</b> Python, Raspberry Pi, OpenCV, MediaPipe, TensorFlow, NumPy
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Firli-stack/ResQ-Freeze"><b>ResQ-Freeze</b></a> · <i>IoT · Public</i><br />
-      Smart cold-chain &amp; refrigerator freshness monitoring with gas sensors and automated spoilage alerts.<br />
-      <b>Stack:</b> ESP32 · Python · FastAPI · REST API
+      <a href="https://github.com/Firli-stack/ResQ-Freeze"><b>ResQ-Freeze</b></a> (IoT, Public)<br /><br />
+      Smart cold-chain and refrigerator monitoring with gas and humidity sensors, automated spoilage alerts, and recipe suggestions.<br /><br />
+      <b>Stack:</b> ESP32, Python, FastAPI, REST API
     </td>
   </tr>
 </table>
 
 <details>
-  <summary><b>View More Academic &amp; Web Projects (3)</b></summary>
+  <summary><b>More Academic and Web Projects (3)</b></summary>
   <ul>
-    <li><a href="https://github.com/Firli-stack/Mole-Marketplace"><b>Mole-Marketplace</b></a> — Online marketplace web app (Laravel, Blade, PHP, MySQL)</li>
-    <li><a href="https://github.com/Firli-stack/btc-store"><b>btc-store</b></a> — Game top-up &amp; e-commerce platform (Laravel, PHP, MySQL)</li>
-    <li><a href="https://github.com/Firli-stack/Jual-Action-Figure"><b>Jual-Action-Figure</b></a> — Action figure storefront (Laravel, Blade, PHP)</li>
+    <li><a href="https://github.com/Firli-stack/Mole-Marketplace"><b>Mole-Marketplace</b></a>: Online marketplace web app (Laravel, Blade, PHP, MySQL)</li>
+    <li><a href="https://github.com/Firli-stack/btc-store"><b>btc-store</b></a>: Game top-up and e-commerce platform (Laravel, PHP, MySQL)</li>
+    <li><a href="https://github.com/Firli-stack/Jual-Action-Figure"><b>Jual-Action-Figure</b></a>: Action figure storefront (Laravel, Blade, PHP)</li>
   </ul>
 </details>
 
