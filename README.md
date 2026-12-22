@@ -208,8 +208,8 @@
       </td>
       <td align="center" valign="middle" width="52%">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/github-metrics-dark.svg?v=3" />
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/github-metrics.svg?v=3" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/github-metrics-dark.svg?v=5" />
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/github-metrics.svg?v=5" />
           <img src="https://raw.githubusercontent.com/Firli-stack/Firli-stack/main/github-metrics.svg?v=3" alt="GitHub Metrics & Languages" />
         </picture>
       </td>
